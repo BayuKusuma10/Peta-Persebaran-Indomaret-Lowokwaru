@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Persebaran Indomaret Lowokwaru</title>
+    <style>
+        /* Reset CSS Sederhana */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Navigasi */
+        nav {
+            background-color: #0055a5; /* Warna Biru Indomaret */
+            padding: 1rem 5%;
+            color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav h1 {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Kontainer Utama */
+        .container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            flex-wrap: wrap;
+        }
+
+        /* Bagian Kartu Konten */
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 800px;
+            text-align: center;
+            border-top: 5px solid #dd0000; /* Aksen Merah */
+            border-bottom: 5px solid #ffce00; /* Aksen Kuning */
+        }
+
+        .card h2 {
+            color: #0055a5;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .card p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            color: #555;
+        }
+
+        /* Fitur List */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .feature-item {
+            background: #eef5ff;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: #0055a5;
+            font-weight: 600;
+        }
+
+        /* Tombol Aksi */
+        .btn-start {
+            display: inline-block;
+            background-color: #0055a5;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 4px 15px rgba(0, 85, 165, 0.3);
+        }
+
+        .btn-start:hover {
+            background-color: #004080;
+            transform: translateY(-2px);
+        }
+
+        /* Profil Pembuat (Sesuai PDF Hal 4 & 9) */
+        .footer-profile {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        .footer-profile strong {
+            display: block;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>SIG - WebGIS Lowokwaru</h1>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>Peta Persebaran Indomaret Kecamatan Lowokwaru</h2>
+            
+            <p>
+                Selamat datang di Sistem Informasi Geografis (SIG) berbasis Web. 
+                Peta interaktif ini menyajikan data spasial mengenai titik lokasi gerai Indomaret 
+                yang tersebar di seluruh wilayah Kecamatan Lowokwaru, Kota Malang. 
+                Website ini dibuat untuk memenuhi Tugas UAS Mata Kuliah SIG.
+            </p>
+
+            <div class="features">
+                <div class="feature-item">📍 Lokasi Akurat</div>
+                <div class="feature-item">🗺️ Navigasi Interaktif</div>
+                <div class="feature-item">ℹ️ Informasi Detail</div>
+            </div>
+
+            <a href="peta.html" class="btn-start">Lihat Peta Interaktif ➜</a>
+
+            <div class="footer-profile">
+                <p>Dibuat Oleh:</p>
+                <strong>Nama: BAYU PRIMA DUTA KUSUMA</strong>
+                <strong>NIM: 23201121</strong>
+                <span>Teknik Informatika - Institut Asia Malang</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
